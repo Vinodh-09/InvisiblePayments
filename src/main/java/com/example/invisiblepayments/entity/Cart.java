@@ -1,5 +1,6 @@
-package com.cognizant.smartpay.entity;
+//package com.cognizant.smartpay.entity;
 
+package com.example.invisiblepayments.entity;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
 import java.util.ArrayList;

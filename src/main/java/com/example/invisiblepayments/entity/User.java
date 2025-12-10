@@ -1,5 +1,4 @@
-package com.cognizant.smartpay.entity;
-
+package com.example.invisiblepayments.entity;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;

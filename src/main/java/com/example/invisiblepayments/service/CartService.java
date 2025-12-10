@@ -1,20 +1,20 @@
-package com.cognizant.smartpay.service;
+package com.example.invisiblepayments.service;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.cognizant.smartpay.entity.Cart;
-import com.cognizant.smartpay.entity.CartItem;
-import com.cognizant.smartpay.entity.Product;
-import com.cognizant.smartpay.entity.RfidProducts;
-import com.cognizant.smartpay.entity.User;
-import com.cognizant.smartpay.repository.CartItemRepository;
-import com.cognizant.smartpay.repository.CartRepository;
-import com.cognizant.smartpay.repository.ProductRepository;
-import com.cognizant.smartpay.repository.RfidProductsRepository;
-import com.cognizant.smartpay.repository.UserRepository;
+import com.example.invisiblepayments.entity.Cart;
+import com.example.invisiblepayments.entity.CartItem;
+import com.example.invisiblepayments.entity.Product;
+import com.example.invisiblepayments.entity.RfidProducts;
+import com.example.invisiblepayments.entity.User;
+import com.example.invisiblepayments.repo.CartItemRepository;
+import com.example.invisiblepayments.repo.CartRepository;
+import com.example.invisiblepayments.repo.ProductRepository;
+import com.example.invisiblepayments.repo.RfidProductsRepository;
+import com.example.invisiblepayments.repo.UserRepository;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

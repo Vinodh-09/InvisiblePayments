@@ -10,6 +10,6 @@ import com.example.invisiblepayments.entity.Product;
 @Repository
 public interface ProductRepository extends JpaRepository<Product, Long> {
 
-    Optional<Product> findByRfidCode(String rfidCode);
+//    Optional<Product> findByRfidCode(String rfidCode);
 }
 

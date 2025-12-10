@@ -1,10 +1,12 @@
-package com.cognizant.smartpay.exception;
+package com.example.invisiblepayments.exception;
 
-import com.cognizant.smartpay.dto.ErrorResponse;
+//import com.cognizant.smartpay.dto.ErrorResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+import com.example.invisiblepayments.Dto.ErrorResponse;
 
 /**
  * Global exception handler for the application

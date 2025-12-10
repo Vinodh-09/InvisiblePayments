@@ -1,4 +1,4 @@
-package com.cognizant.smartpay.exception;
+package com.example.invisiblepayments.exception;
 
 /**
  * Exception thrown when biometric authentication fails

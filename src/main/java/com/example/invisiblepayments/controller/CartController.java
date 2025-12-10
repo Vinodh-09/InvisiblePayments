@@ -1,10 +1,14 @@
-package com.cognizant.smartpay.controller;
+package com.example.invisiblepayments.controller;
 
-import com.cognizant.smartpay.entity.CartItem;
-import com.cognizant.smartpay.service.CartService;
+//import com.cognizant.smartpay.entity.CartItem;
+//import com.cognizant.smartpay.service.CartService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+
+import com.example.invisiblepayments.entity.CartItem;
+import com.example.invisiblepayments.service.CartService;
 
 import java.util.List;
 import java.util.Map;
