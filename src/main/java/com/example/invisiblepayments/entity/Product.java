@@ -1,81 +1,70 @@
-package com.example.invisiblepayments.entity;
+package com.cognizant.smartpay.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "products")
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Product {
 
-	@Id
-	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private Long productId;
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "product_id")
+    private Long productId;
 
-    private String productName;
-    private String rfidCode;
-    private double price;
-    private String status;
-    private int availableCount;
+    @Column(name = "name", nullable = false, length = 100)
+    private String name;
 
-    public Long getProductId() {
-		return productId;
-	}
+    @Column(name = "brand", length = 50)
+    private String brand;
 
-	public void setProductId(Long productId) {
-		this.productId = productId;
-	}
+    @Column(name = "category_id")
+    private Integer categoryId;
 
-	public String getProductName() {
-		return productName;
-	}
+    @Column(name = "description", columnDefinition = "TEXT")
+    private String description;
 
-	public void setProductName(String productName) {
-		this.productName = productName;
-	}
+    @Column(name = "mrp", precision = 10, scale = 2)
+    private BigDecimal mrp;
 
-	public String getRfidCode() {
-		return rfidCode;
-	}
+    @Column(name = "selling_price", precision = 10, scale = 2)
+    private BigDecimal sellingPrice;
 
-	public void setRfidCode(String rfidCode) {
-		this.rfidCode = rfidCode;
-	}
+    @Column(name = "discount_percentage", precision = 5, scale = 2)
+    private BigDecimal discountPercentage;
 
-	public double getPrice() {
-		return price;
-	}
+    @Column(name = "unit", length = 20)
+    private String unit;
 
-	public void setPrice(double price) {
-		this.price = price;
-	}
+    @Column(name = "weight", length = 20)
+    private String weight;
 
-	public String getStatus() {
-		return status;
-	}
+    @Column(name = "image_url", length = 255)
+    private String imageUrl;
 
-	public void setStatus(String status) {
-		this.status = status;
-	}
+    @Column(name = "barcode", length = 50)
+    private String barcode;
 
-	public int getAvailableCount() {
-		return availableCount;
-	}
+    @Column(name = "stock_quantity")
+    private Integer stockQuantity;
 
-	public void setAvailableCount(int availableCount) {
-		this.availableCount = availableCount;
-	}
+    @Column(name = "min_stock_level")
+    private Integer minStockLevel;
 
-	public Product() {}
+    @Column(name = "is_available")
+    private Boolean isAvailable;
 
-    public Product(String productName, String rfidCode,
-                   double price, String status, int availableCount) {
-        this.productName = productName;
-        this.rfidCode = rfidCode;
-        this.price = price;
-        this.status = status;
-        this.availableCount = availableCount;
-    }
+    @Column(name = "created_at")
+    private LocalDateTime createdAt;
+
+    @Column(name = "updated_at")
+    private LocalDateTime updatedAt;
 }
